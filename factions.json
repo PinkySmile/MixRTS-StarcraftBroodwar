@@ -10,7 +10,7 @@
 		},
 		"money": [ "sc:mineral", "sc:vespene_gas" ],
 		"grid": { "x": 32, "y": 32 },
-		"starting_money": { "sc:mineral": 300, "sc:vespene_gas": 0 },
+		"starting_money": { "sc:mineral": 50, "sc:vespene_gas": 0 },
 		"regress_tech": true,
 		"has_radar": true,
 		"radar_powered": false,
@@ -37,6 +37,10 @@
 			"file": "terran/animations.json",
 			"key": "command_center",
 			"size": { "x": 128, "y": 96 }
+		},
+		"resource_icons": {
+			"base:supply": "ui/resources/terran_supply.png",
+			"sc:vespene_gas": "ui/resources/terran_gas.png"
 		},
 
 		"queues": {
@@ -124,6 +128,10 @@
 			"key": "nexus",
 			"size": { "x": 128, "y": 96 }
 		},
+		"resource_icons": {
+			"base:supply": "ui/resources/protoss_supply.png",
+			"sc:vespene_gas": "ui/resources/protoss_gas.png"
+		},
 
 		"queues": {
 			"probe": {
@@ -159,6 +167,10 @@
 			"file": "zerg/animations.json",
 			"key": "hatchery",
 			"size": { "x": 128, "y": 96 }
+		},
+		"resource_icons": {
+			"base:supply": "ui/resources/zerg_supply.png",
+			"sc:vespene_gas": "ui/resources/zerg_gas.png"
 		},
 
 		"queues": {

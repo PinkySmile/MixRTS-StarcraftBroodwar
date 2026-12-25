@@ -17,7 +17,7 @@
 		"queue": "nexus",
 		"armor": "building",
 		"requirements": [],
-		"cost": { "minerals": 300 },
+		"cost": { "sc:mineral": 300 },
 		"sight": 4,
 		"tags": ["capturable_building", "building"],
 		"_build_anim": { "anim": "cony_make", "layer": 1, "delay": 6 },
