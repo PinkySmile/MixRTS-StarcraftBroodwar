@@ -234,6 +234,7 @@ void SCBWUI::_loadCameos()
 
 		this->_cameos[start + name] = tgui::Texture{entryPath.native(), {}, {}, true};
 	}
+	this->_cameos[start + "conc"] = this->_cameos[start + "concrete3x2"];
 }
 
 void SCBWUI::_setupQueues()
