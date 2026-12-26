@@ -49,7 +49,6 @@ private:
 	tgui::ScrollablePanel::Ptr _buildQueue;
 	tgui::ScrollablePanel::Ptr _unitsQueue;
 
-	std::unordered_map<std::string, tgui::Texture> _cameos;
 	std::array<tgui::Picture::Ptr, 8> _creditDigits;
 	std::array<char, 8> _creditOldDigits{11, 11, 11, 11, 11, 11, 11, 11};
 	std::array<tgui::Texture, 11> _creditRawDigits;
