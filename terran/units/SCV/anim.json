@@ -1,0 +1,309 @@
+{
+	"_general": {
+		"bounds": { "x": 0, "y": 0, "w": 0, "h": 0 },
+		"coloring": { "type": "palette", "indices": [15, 14, 13, 12, 11, 10, 9, 8] }
+	},
+
+	"SCV": [
+		{
+			"sprite": "terran/units/SCV/scv0.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_0": [
+		{
+			"sprite": "terran/units/SCV/scv0.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_1": [
+		{
+			"sprite": "terran/units/SCV/scv2.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_2": [
+		{
+			"sprite": "terran/units/SCV/scv4.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_3": [
+		{
+			"sprite": "terran/units/SCV/scv6.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_4": [
+		{
+			"sprite": "terran/units/SCV/scv8.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_5": [
+		{
+			"sprite": "terran/units/SCV/scv10.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_6": [
+		{
+			"sprite": "terran/units/SCV/scv12.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_7": [
+		{
+			"sprite": "terran/units/SCV/scv14.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_8": [
+		{
+			"sprite": "terran/units/SCV/scv16.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_9": [
+		{
+			"sprite": "terran/units/SCV/scv14.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_10": [
+		{
+			"sprite": "terran/units/SCV/scv12.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_11": [
+		{
+			"sprite": "terran/units/SCV/scv10.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_12": [
+		{
+			"sprite": "terran/units/SCV/scv8.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_13": [
+		{
+			"sprite": "terran/units/SCV/scv6.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_14": [
+		{
+			"sprite": "terran/units/SCV/scv4.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_15": [
+		{
+			"sprite": "terran/units/SCV/scv2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_16": [
+		{
+			"sprite": "terran/units/SCV/scv0.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build": [
+		{
+			"sprite": "terran/units/SCV/scv17.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv35.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_0": [
+		{
+			"sprite": "terran/units/SCV/scv17.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv35.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_1": [
+		{
+			"sprite": "terran/units/SCV/scv19.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv37.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_2": [
+		{
+			"sprite": "terran/units/SCV/scv21.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv39.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_3": [
+		{
+			"sprite": "terran/units/SCV/scv23.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv41.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_4": [
+		{
+			"sprite": "terran/units/SCV/scv25.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv43.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_5": [
+		{
+			"sprite": "terran/units/SCV/scv27.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv45.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_6": [
+		{
+			"sprite": "terran/units/SCV/scv29.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv47.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_7": [
+		{
+			"sprite": "terran/units/SCV/scv31.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/SCV/scv49.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"SCV_build_8": [
+		{
+			"sprite": "terran/units/SCV/scv31.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv49.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_9": [
+		{
+			"sprite": "terran/units/SCV/scv29.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv47.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_10": [
+		{
+			"sprite": "terran/units/SCV/scv27.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv45.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_11": [
+		{
+			"sprite": "terran/units/SCV/scv25.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv43.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_12": [
+		{
+			"sprite": "terran/units/SCV/scv23.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv41.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_13": [
+		{
+			"sprite": "terran/units/SCV/scv21.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv39.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_14": [
+		{
+			"sprite": "terran/units/SCV/scv19.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv37.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"SCV_build_15": [
+		{
+			"sprite": "terran/units/SCV/scv17.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/SCV/scv35.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	]
+}

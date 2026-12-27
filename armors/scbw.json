@@ -1,2 +1,20 @@
 {
+	"explosive_missile": {
+		"scbw:su": 0.5,
+		"scbw:mu": 0.75,
+		"scbw:lu": 1,
+		"scbw:building": 1
+	},
+	"normal": {
+		"scbw:su": 1,
+		"scbw:mu": 1,
+		"scbw:lu": 1,
+		"scbw:building": 1
+	},
+	"concussive": {
+		"scbw:su": 1,
+		"scbw:mu": 0.5,
+		"scbw:lu": 0.25,
+		"scbw:building": 1
+	}
 }

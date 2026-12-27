@@ -1,0 +1,108 @@
+{
+	"_general": {
+		"bounds": { "x": 0, "y": 0, "w": 0, "h": 0 },
+		"coloring": { "type": "palette", "indices": [15, 14, 13, 12, 11, 10, 9, 8] }
+	},
+	"proj.misl_0": [
+		{
+			"sprite": "terran/weapons/missile0.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_1": [
+		{
+			"sprite": "terran/weapons/missile1.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_2": [
+		{
+			"sprite": "terran/weapons/missile2.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_3": [
+		{
+			"sprite": "terran/weapons/missile3.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_4": [
+		{
+			"sprite": "terran/weapons/missile4.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_5": [
+		{
+			"sprite": "terran/weapons/missile5.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_6": [
+		{
+			"sprite": "terran/weapons/missile6.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_7": [
+		{
+			"sprite": "terran/weapons/missile7.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_8": [
+		{
+			"sprite": "terran/weapons/missile8.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_9": [
+		{
+			"sprite": "terran/weapons/missile9.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_10": [
+		{
+			"sprite": "terran/weapons/missile10.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_11": [
+		{
+			"sprite": "terran/weapons/missile11.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_12": [
+		{
+			"sprite": "terran/weapons/missile12.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_13": [
+		{
+			"sprite": "terran/weapons/missile13.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_14": [
+		{
+			"sprite": "terran/weapons/missile14.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_15": [
+		{
+			"sprite": "terran/weapons/missile15.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"proj.misl_16": [
+		{
+			"sprite": "terran/weapons/missile16.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	]
+}

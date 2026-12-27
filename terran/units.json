@@ -11,7 +11,7 @@
 	},
 	"scv": {
 		"anims": [
-			{ "anim": "command_center", "layer": 1 }
+			{ "anim": "SCV", "layer": 1 }
 		],
 		"counts_for_short_game": true,
 		"central": true,
@@ -20,16 +20,50 @@
 		"grid_bound": true,
 		"requirements": [],
 		"cost": { "sc:mineral": 50 },
-		"sight": 4,
-		"speed": 1,
+		"directions": 16,
+		"sight": 7,
+		"speed": 1.476,
 		"pass_flags": 1,
-		"tags": ["capturable_building", "building"],
-		"_build_anim": { "anim": "cony_make", "layer": 1, "delay": 6 },
-		"producing_anim": { "anim": "command_center_anim", "layer": 1, "delay": 6 },
-		"hp": 3000,
+		"tags": ["infantry","bio","mech"],
+		"producing_anim": { "anim": "SCV_build", "layer": 1, "delay": 6 },
+		"hp": 60,
 		"gives_queue": "scv",
 		"build_speed": 630,
-		"size": { "x": 32, "y": 32 },
-		"select": { "y": -4, "h": 32, "w": 32 }
+		"size": { "x": 23, "y": 23 },
+		"select": { "y": -4, "h": 23, "w": 23 },
+		"resource_storage": 1,
+		"harvest_anim": {
+			"anim": "SCV_build",
+			"layer": 0,
+			"delay": 10,
+			"dirs": 8
+		},
+		"dump": {
+			"dir": 0,
+			"delay": 1,
+			"delay_after": 1,
+			"during":     { "anim": "SCV", "layer": 1 },
+			"start_anim": { "anim": "SCV", "layer": 1 },
+			"stop_anim":  { "anim": "SCV", "layer": 1 }
+		}
+	},
+	"marine": {
+		"anims": [
+			{ "anim": "marine_shoot", "layer": 1 }
+		],
+		"queue": "barracks",
+		"armor": "building",
+		"grid_bound": true,
+		"requirements": ["barracks"],
+		"cost": { "sc:mineral": 50 },
+		"directions": 16,
+		"tags": ["infantry","bio"],
+		"sight": 7,
+		"speed": 1.2,
+		"pass_flags": 1,
+		"hp": 40,
+		"build_speed": 756,
+		"size": { "x": 17, "y": 20 },
+		"select": { "y": -4, "h": 17, "w": 20 }
 	}
 }

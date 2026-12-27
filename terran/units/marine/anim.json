@@ -1,0 +1,361 @@
+{
+	"_general": {
+		"bounds": { "x": 0, "y": 0, "w": 0, "h": 0 },
+		"coloring": { "type": "palette", "indices": [15, 14, 13, 12, 11, 10, 9, 8] }
+	},
+
+	"marine": [
+		{
+			"sprite": "terran/units/marine/marine0.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_0": [
+		{
+			"sprite": "terran/units/marine/marine0.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_1": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_2": [
+		{
+			"sprite": "terran/units/marine/marine4.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_3": [
+		{
+			"sprite": "terran/units/marine/marine6.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_4": [
+		{
+			"sprite": "terran/units/marine/marine8.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_5": [
+		{
+			"sprite": "terran/units/marine/marine10.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_6": [
+		{
+			"sprite": "terran/units/marine/marine12.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_7": [
+		{
+			"sprite": "terran/units/marine/marine14.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_8": [
+		{
+			"sprite": "terran/units/marine/marine16.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_9": [
+		{
+			"sprite": "terran/units/marine/marine14.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_10": [
+		{
+			"sprite": "terran/units/marine/marine12.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_11": [
+		{
+			"sprite": "terran/units/marine/marine10.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_12": [
+		{
+			"sprite": "terran/units/marine/marine8.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_13": [
+		{
+			"sprite": "terran/units/marine/marine6.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_14": [
+		{
+			"sprite": "terran/units/marine/marine4.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_15": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_0": [
+		{
+			"sprite": "terran/units/marine/marine18.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine34.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine52.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_1": [
+		{
+			"sprite": "terran/units/marine/marine20.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine36.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine52.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_2": [
+		{
+			"sprite": "terran/units/marine/marine22.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine38.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine54.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_3": [
+		{
+			"sprite": "terran/units/marine/marine24.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine40.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine56.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_4": [
+		{
+			"sprite": "terran/units/marine/marine26.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine42.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine58.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_5": [
+		{
+			"sprite": "terran/units/marine/marine28.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine44.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine60.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_6": [
+		{
+			"sprite": "terran/units/marine/marine30.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine46.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine62.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_7": [
+		{
+			"sprite": "terran/units/marine/marine32.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine48.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine64.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_8": [
+		{
+			"sprite": "terran/units/marine/marine34.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine50.png",
+			"offset": { "x": -24, "y": -24 }
+		},
+		{
+			"sprite": "terran/units/marine/marine66.png",
+			"offset": { "x": -24, "y": -24 }
+		}
+	],
+	"marine_shoot_9": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_10": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_11": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_12": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_13": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_14": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"marine_shoot_15": [
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		},
+		{
+			"sprite": "terran/units/marine/marine2.png",
+			"offset": { "x": -24, "y": -24 },
+			"mirror": {"x":true, "y":false}
+		}
+	]
+}

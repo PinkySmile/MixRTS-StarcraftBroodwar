@@ -1,2 +1,35 @@
 {
+	"explosive_missile": {
+		"none": 0.5,
+		"wall": 1,
+		"building": 1,
+		"wood": 0.75,
+		"light": 1,
+		"heavy": 1,
+		"concrete": 1,
+		"cy": 1,
+		"harvester": 1
+	},
+	"normal": {
+		"none": 1,
+		"wall": 1,
+		"building": 1,
+		"wood": 1,
+		"light": 1,
+		"heavy": 1,
+		"concrete": 1,
+		"cy": 1,
+		"harvester": 1
+	},
+	"concussive": {
+		"none": 1,
+		"wall": 1,
+		"building": 1,
+		"wood": 0.50,
+		"light": 0.25,
+		"heavy": 0.25,
+		"concrete": 1,
+		"cy": 1,
+		"harvester": 0.25
+	}
 }

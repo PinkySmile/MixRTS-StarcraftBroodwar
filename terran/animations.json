@@ -11,6 +11,18 @@
 	],
 	"command_center_build": [
 		{
+			"sprite": "terran/building_plates/tbldlrg0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
 			"sprite": "terran/command_center/control1.png",
 			"offset": { "x": 0, "y": -32 }
 		}
@@ -77,5 +89,1305 @@
 			"repeat": 3
 		},
 		{}
+	],
+	"supply_depot": [
+		{
+			"sprite": "terran/supply_depot/depot0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"supply_depot_build": [
+		{
+			"sprite": "terran/building_plates/tbldsml0.png",
+			"offset": { "x": 0, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": 0, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": 0, "y": -16 }
+		},
+		{
+			"sprite": "terran/supply_depot/depot1.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"supply_depot_anim": [
+		{
+			"sprite": "terran/supply_depot/depott0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott1.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott4.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott5.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"supply_depot_anim_white": [
+		{
+			"sprite": "terran/supply_depot/depott6.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott7.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott8.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott9.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott10.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/supply_depot/depott11.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"barracks": [
+		{
+			"sprite": "terran/barracks/tbarrack0.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"barracks_build": [
+		{
+			"sprite": "terran/building_plates/tbldlrg0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/barracks/tbarrack1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"barracks_take_off": [
+		{
+			"sprite": "terran/barracks/tbarrack2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/barracks/tbarrack3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/barracks/tbarrack4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"barracks_fly": [
+		{
+			"sprite": "terran/barracks/tbarrack4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"barracks_land": [
+		{
+			"sprite": "terran/barracks/tbarrack4.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/barracks/tbarrack3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/barracks/tbarrack2.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"barracks_anim": [
+		{
+			"sprite": "terran/barracks/tbarrack7.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 4
+		},
+		{
+			"sprite": "terran/barracks/tbarrack8.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		},
+		{
+			"sprite": "terran/barracks/tbarrack7.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 5
+		},
+		{
+			"sprite": "terran/barracks/tbarrack8.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		},
+		{
+			"sprite": "terran/barracks/tbarrack7.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		},
+		{
+			"sprite": "terran/barracks/tbarrack8.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		}
+	],
+	"refinery": [
+		{
+			"sprite": "terran/refinery/refinery0.png",
+			"offset": { "x": -32, "y": -64 }
+		}
+	],
+	"refinery_build": [
+		{
+			"sprite": "terran/refinery/refinery1.png",
+			"offset": { "x": -32, "y": -64 }
+		},
+		{
+			"sprite": "terran/refinery/refinery2.png",
+			"offset": { "x": -32, "y": -64 }
+		},
+		{
+			"sprite": "terran/refinery/refinery3.png",
+			"offset": { "x": -32, "y": -64 }
+		},
+		{
+			"sprite": "terran/refinery/refinery4.png",
+			"offset": { "x": -32, "y": -64 }
+		}
+	],
+	"academy": [
+		{
+			"sprite": "terran/academy/academy0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"academy_build": [
+		{
+			"sprite": "terran/building_plates/tbldmed0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed1.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/academy/academy1.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"engi_bay": [
+		{
+			"sprite": "terran/engi_bay/weaponpl0.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"engi_bay_build": [
+		{
+			"sprite": "terran/building_plates/tbldlrg0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpl1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"engi_bay_take_off": [
+		{
+			"sprite": "terran/engi_bay/weaponpl2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpl3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpl4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"engi_bay_fly": [
+		{
+			"sprite": "terran/engi_bay/weaponpl4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"engi_bay_land": [
+		{
+			"sprite": "terran/engi_bay/weaponpl4.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpl3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpl2.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"engi_bay_anim": [
+		{
+			"sprite": "terran/engi_bay/weaponpt0.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 4
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpt1.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpt2.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 5
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpt3.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpt4.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		},
+		{
+			"sprite": "terran/engi_bay/weaponpt5.png",
+			"offset": { "x": -32, "y": -32 },
+			"repeat": 2
+		}
+	],
+	"misl_turret": [
+		{
+			"sprite": "terran/misl_turret/missile2.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_build": [
+		{
+			"sprite": "terran/building_plates/tbldsml0.png",
+			"offset": { "x": -16, "y": -24 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": -16, "y": -24 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": -16, "y": -24 }
+		},
+		{
+			"sprite": "terran/misl_turret/missile1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_0": [
+		{
+			"sprite": "terran/misl_turret/missilet0.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_1": [
+		{
+			"sprite": "terran/misl_turret/missilet1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_2": [
+		{
+			"sprite": "terran/misl_turret/missilet2.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_3": [
+		{
+			"sprite": "terran/misl_turret/missilet3.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_4": [
+		{
+			"sprite": "terran/misl_turret/missilet4.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_5": [
+		{
+			"sprite": "terran/misl_turret/missilet5.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_6": [
+		{
+			"sprite": "terran/misl_turret/missilet6.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_7": [
+		{
+			"sprite": "terran/misl_turret/missilet7.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_8": [
+		{
+			"sprite": "terran/misl_turret/missilet8.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_9": [
+		{
+			"sprite": "terran/misl_turret/missilet9.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_10": [
+		{
+			"sprite": "terran/misl_turret/missilet10.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_11": [
+		{
+			"sprite": "terran/misl_turret/missilet11.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_12": [
+		{
+			"sprite": "terran/misl_turret/missilet12.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_13": [
+		{
+			"sprite": "terran/misl_turret/missilet13.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_14": [
+		{
+			"sprite": "terran/misl_turret/missilet14.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_15": [
+		{
+			"sprite": "terran/misl_turret/missilet15.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_16": [
+		{
+			"sprite": "terran/misl_turret/missilet16.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_17": [
+		{
+			"sprite": "terran/misl_turret/missilet15.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_18": [
+		{
+			"sprite": "terran/misl_turret/missilet14.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_19": [
+		{
+			"sprite": "terran/misl_turret/missilet13.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_20": [
+		{
+			"sprite": "terran/misl_turret/missilet12.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_21": [
+		{
+			"sprite": "terran/misl_turret/missilet11.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_22": [
+		{
+			"sprite": "terran/misl_turret/missilet10.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_23": [
+		{
+			"sprite": "terran/misl_turret/missilet9.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_24": [
+		{
+			"sprite": "terran/misl_turret/missilet8.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_25": [
+		{
+			"sprite": "terran/misl_turret/missilet7.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_26": [
+		{
+			"sprite": "terran/misl_turret/missilet6.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_27": [
+		{
+			"sprite": "terran/misl_turret/missilet5.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_28": [
+		{
+			"sprite": "terran/misl_turret/missilet4.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_29": [
+		{
+			"sprite": "terran/misl_turret/missilet3.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_30": [
+		{
+			"sprite": "terran/misl_turret/missilet2.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_31": [
+		{
+			"sprite": "terran/misl_turret/missilet1.png",
+			"offset": { "x": -32, "y": -32 },
+			"mirror": {"x":true, "y":false}
+		}
+	],
+	"misl_turret_shoot_dark_17": [
+		{
+			"sprite": "terran/misl_turret/missilet17.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_18": [
+		{
+			"sprite": "terran/misl_turret/missilet18.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_19": [
+		{
+			"sprite": "terran/misl_turret/missilet19.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_20": [
+		{
+			"sprite": "terran/misl_turret/missilet20.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_21": [
+		{
+			"sprite": "terran/misl_turret/missilet21.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_22": [
+		{
+			"sprite": "terran/misl_turret/missilet22.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_23": [
+		{
+			"sprite": "terran/misl_turret/missilet23.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_24": [
+		{
+			"sprite": "terran/misl_turret/missilet24.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_25": [
+		{
+			"sprite": "terran/misl_turret/missilet25.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_26": [
+		{
+			"sprite": "terran/misl_turret/missilet26.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_27": [
+		{
+			"sprite": "terran/misl_turret/missilet27.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_28": [
+		{
+			"sprite": "terran/misl_turret/missilet28.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_29": [
+		{
+			"sprite": "terran/misl_turret/missilet29.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_30": [
+		{
+			"sprite": "terran/misl_turret/missilet30.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_31": [
+		{
+			"sprite": "terran/misl_turret/missilet31.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_32": [
+		{
+			"sprite": "terran/misl_turret/missilet32.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"misl_turret_shoot_dark_33": [
+		{
+			"sprite": "terran/misl_turret/missilet33.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"factory": [
+		{
+			"sprite": "terran/factory/factory0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"factory_build": [
+		{
+			"sprite": "terran/building_plates/tbldmed0.png",
+			"offset": { "x": 16, "y": 0 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed1.png",
+			"offset": { "x": 16, "y": 0 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed2.png",
+			"offset": { "x": 16, "y": 0 }
+		},
+		{
+			"sprite": "terran/factory/factory1.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"factory_take_off": [
+		{
+			"sprite": "terran/factory/factory2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/factory/factory3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/factory/factory4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"factory_fly": [
+		{
+			"sprite": "terran/factory/factory4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"factory_land": [
+		{
+			"sprite": "terran/factory/factory4.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/factory/factory3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/factory/factory2.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"factory_anim": [
+		{
+			"sprite": "terran/factory/factoryt0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/factory/factoryt1.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/factory/factoryt2.png",
+			"offset": { "x": 0, "y": -32 },
+			"repeat": 4
+		},
+		{},
+		{
+			"sprite": "terran/factory/factoryt0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/factory/factoryt1.png",
+			"offset": { "x": 0, "y": -32 },
+			"repeat": 3
+		},
+		{}
+	],
+	"machine_shop": [
+		{
+			"sprite": "terran/machine_shop/machines0.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"machine_shop_build": [
+		{
+			"sprite": "terran/building_plates/tbldmed0.png",
+			"offset": { "x": -16, "y": -32 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed1.png",
+			"offset": { "x": -16, "y": -32 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed2.png",
+			"offset": { "x": -16, "y": -32 }
+		},
+		{
+			"sprite": "terran/machine_shop/machines4.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"machine_shop_anim": [
+		{
+			"sprite": "terran/machine_shop/machines0.png",
+			"offset": { "x": -32, "y": -32 }
+		},
+		{
+			"sprite": "terran/machine_shop/machines1.png",
+			"offset": { "x": -32, "y": -32 }
+		},
+		{
+			"sprite": "terran/machine_shop/machines2.png",
+			"offset": { "x": -32, "y": -32 }
+		},
+		{
+			"sprite": "terran/machine_shop/machines3.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"starport": [
+		{
+			"sprite": "terran/starport/starport0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"starport_build": [
+		{
+			"sprite": "terran/building_plates/tbldlrg0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldlrg2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/starport/starport5.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"starport_take_off": [
+		{
+			"sprite": "terran/starport/starport2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/starport/starport3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/starport/starport4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"starport_fly": [
+		{
+			"sprite": "terran/starport/starport4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"starport_land": [
+		{
+			"sprite": "terran/starport/starport4.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/starport/starport3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/starport/starport2.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"starport_anim": [
+		{
+			"sprite": "terran/starport/starpot0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/starport/starpot1.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/starport/starpot2.png",
+			"offset": { "x": 0, "y": -32 },
+			"repeat": 4
+		},
+		{},
+		{
+			"sprite": "terran/starport/starpot0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/starport/starpot1.png",
+			"offset": { "x": 0, "y": -32 },
+			"repeat": 3
+		},
+		{}
+	],
+	"research": [
+		{
+			"sprite": "terran/research/research0.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"research_build": [
+		{
+			"sprite": "terran/building_plates/tbldmed0.png",
+			"offset": { "x": 16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed1.png",
+			"offset": { "x": 16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed2.png",
+			"offset": { "x": 16, "y": -16 }
+		},
+		{
+			"sprite": "terran/research/research1.png",
+			"offset": { "x": 0, "y": 0 }
+		}
+	],
+	"research_take_off": [
+		{
+			"sprite": "terran/research/research2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/research/research3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/research/research4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"research_fly": [
+		{
+			"sprite": "terran/research/research4.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"research_land": [
+		{
+			"sprite": "terran/research/research4.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/research/research3.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/research/research2.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"research_anim": [
+		{
+			"sprite": "terran/research/reaserct0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/research/reaserct0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/research/reaserct0.png",
+			"offset": { "x": 0, "y": -32 },
+			"repeat": 4
+		},
+		{},
+		{
+			"sprite": "terran/research/reaserct0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{},
+		{
+			"sprite": "terran/research/reaserct0.png",
+			"offset": { "x": 0, "y": -32 },
+			"repeat": 3
+		},
+		{}
+	],
+	"armory": [
+		{
+			"sprite": "terran/armory/armory0.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"armory_build": [
+		{
+			"sprite": "terran/building_plates/tbldmed0.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed1.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed2.png",
+			"offset": { "x": 0, "y": -32 }
+		},
+		{
+			"sprite": "terran/armory/armory1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"armory_anim": [
+		{
+			"sprite": "terran/armory/armoryt0.png",
+			"offset": { "x": -32, "y": -32 }
+		},
+		{
+			"sprite": "terran/armory/armoryt1.png",
+			"offset": { "x": -32, "y": -32 }
+		},
+		{
+			"sprite": "terran/armory/armoryt2.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"pillbox": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_0": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_1": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_2": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_3": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_4": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_5": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_6": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_7": [
+		{
+			"sprite": "terran/pillbox/pillbox0.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"pillbox_build": [
+		{
+			"sprite": "terran/building_plates/tbldmed0.png",
+			"offset": { "x": 0, "y": -24 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed1.png",
+			"offset": { "x": 0, "y": -24 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldmed2.png",
+			"offset": { "x": 0, "y": -24 }
+		},
+		{
+			"sprite": "terran/pillbox/pillbox1.png",
+			"offset": { "x": 0, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_0": [
+		{
+			"sprite": "terran/pillbox/pillboxt1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_1": [
+		{
+			"sprite": "terran/pillbox/pillboxt3.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_2": [
+		{
+			"sprite": "terran/pillbox/pillboxt5.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_3": [
+		{
+			"sprite": "terran/pillbox/pillboxt7.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_4": [
+		{
+			"sprite": "terran/pillbox/pillboxt9.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_5": [
+		{
+			"sprite": "terran/pillbox/pillboxt11.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_6": [
+		{
+			"sprite": "terran/pillbox/pillboxt13.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"effect.pillbox_shoot_7": [
+		{
+			"sprite": "terran/pillbox/pillboxt15.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"nuke_silo": [
+		{
+			"sprite": "terran/nuke_silo/nukesilo0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"nuke_silo_build": [
+		{
+			"sprite": "terran/building_plates/tbldmsml0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/nuke_silo/nukesilo1.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"nuke_silo_anim": [
+		{
+			"sprite": "terran/nuke_silo/nukesilt0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"covert_ops": [
+		{
+			"sprite": "terran/covert_ops/genelab0.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"covert_ops_build": [
+		{
+			"sprite": "terran/building_plates/tbldmsml0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/covert_ops/genelab1.png",
+			"offset": { "x": -32, "y": -32 }
+		}
+	],
+	"covert_ops_anim": [
+		{
+			"sprite": "terran/covert_ops/genelabt0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"comsat": [
+		{
+			"sprite": "terran/comsat/comsat0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"comsat_build": [
+		{
+			"sprite": "terran/building_plates/tbldmsml0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/comsat/comsat1.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"comsat_anim": [
+		{
+			"sprite": "terran/comsat/comsatt0.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt1.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt2.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt3.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt4.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt5.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt6.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt7.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt8.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/comsat/comsatt9.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"control_tower": [
+		{
+			"sprite": "terran/control_tower/drydocks0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"control_tower_build": [
+		{
+			"sprite": "terran/building_plates/tbldmsml0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/control_tower/drydocks1.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"control_tower_anim": [
+		{
+			"sprite": "terran/control_tower/drydockt0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"physics": [
+		{
+			"sprite": "terran/physics/physics0.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"physics_build": [
+		{
+			"sprite": "terran/building_plates/tbldmsml0.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml1.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/building_plates/tbldsml2.png",
+			"offset": { "x": -16, "y": -16 }
+		},
+		{
+			"sprite": "terran/physics/physics6.png",
+			"offset": { "x": -32, "y": 0 }
+		}
+	],
+	"physics_anim": [
+		{
+			"sprite": "terran/physics/physics1.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/physics/physics2.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/physics/physics3.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/physics/physics4.png",
+			"offset": { "x": -32, "y": 0 }
+		},
+				{
+			"sprite": "terran/physics/physics5.png",
+			"offset": { "x": -32, "y": 0 }
+		}
 	]
 }

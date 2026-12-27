@@ -1,2 +1,24 @@
 {
+	"_general": {
+		"inaccuracy_dist": 0.125,
+		"accurate": true,
+		"aoe": false
+	},
+	"weapon.misl": {
+		"type": "projectile",
+		"_sound": "missile_sound",
+		"_hit_effect": "missile_hit",
+		"projectile": {
+			"directions": 16,
+			"anim": { "anim": "proj.misl", "layer": 2 },
+			"_trail": "trail_missile",
+			"speed": 12
+		},
+		"damage": 20,
+		"range": 224,
+		"warhead": "explosive_missile",
+		"can_hit_tags": ["bio", "any"],
+		"ground": false,
+		"air": true
+	}
 }

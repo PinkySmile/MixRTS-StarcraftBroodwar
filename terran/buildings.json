@@ -17,22 +17,458 @@
 		"queue": "scv",
 		"armor": "building",
 		"requirements": [],
-		"cost": { "sc:mineral": 300 },
-		"sight": 4,
+		"cost": { "sc:mineral": 400 },
+		"sight": 10,
+		"point": { "x": 32, "y": -32 },
 		"spawn_offset": {"x": 64, "y": 64},
 		"exit_offset": {"x": 64, "y": 96},
 		"tags": ["capturable_building", "building"],
-		"_build_anim": { "anim": "cony_make", "layer": 1, "delay": 6 },
+		"build_anim": { "anim": "command_center_build", "layer": 1, "delay": 30 },
 		"producing_anim": { "anim": "command_center_anim", "layer": 1, "delay": 3 },
-		"hp": 3000,
+		"hp": 1500,
+		"supply": 10,
 		"gives_queue": "command_center",
-		"build_speed": 3750,
+		"build_speed": 3780,
+		"accept_resources": [ "base:credits" ],
 		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 7, "x": 6, "w": 117, "h": 83 },
 		"select": { "y": -4, "h": 128, "w": 96 },
 		"tiles": [
 			[15, 15, 15, 15],
 			[15, 15, 15, 15],
 			[15, 15, 15, 15]
+		]
+	},
+	"supply_depot": {
+		"anims": [
+			{ "anim": "supply_depot", "layer": 1 },
+			{ "anim": "supply_depot_anim", "layer": 1, "delay": 6 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 100 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "supply_depot_build", "layer": 1, "delay": 30 },
+		"hp": 500,
+		"supply": 8,
+		"build_speed": 1260,
+		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 10, "x": 10, "w": 77, "h": 49 },
+		"select": { "y": -4, "h": 96, "w": 64 },
+		"tiles": [
+			[14, 14, 14],
+			[14, 14, 14]
+		]
+	},
+	"barracks": {
+		"anims": [
+			{ "anim": "barracks", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 150 },
+		"sight": 8,
+		"spawn_offset": {"x": 64, "y": 64},
+		"exit_offset": {"x": 64, "y": 96},
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "barracks_build", "layer": 1, "delay": 30 },
+		"producing_anim": { "anim": "barracks_anim", "layer": 1, "delay": 6 },
+		"hp": 1000,
+		"gives_queue": "barracks",
+		"build_speed": 2520,
+		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 8, "x": 16, "w": 105, "h": 73 },
+		"select": { "y": -4, "h": 128, "w": 96 },
+		"tiles": [
+			[14, 14, 14, 14],
+			[14, 14, 14, 14],
+			[14, 14, 14, 14]
+		]
+	},
+	"refinery": {
+		"anims": [
+			{ "anim": "refinery", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 100 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "refinery_build", "layer": 1, "delay": 30 },
+		"hp": 750,
+		"build_speed": 1260,
+		"spawn_on_producer": true,
+		"produce": "sc:vespene_gas",
+		"harvester_disappear": true,
+		"size": { "x": 128, "y": 64 },
+		"hitbox": { "y": 0, "x": 8, "w": 113, "h": 64 },
+		"select": { "y": -4, "h": 128, "w": 64 },
+		"tiles": [
+			[14, 14, 14, 14],
+			[14, 14, 14, 14]
+		]
+	},
+	"academy": {
+		"anims": [
+			{ "anim": "academy", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 150 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "academy_build", "layer": 1, "delay": 30 },
+		"hp": 600,
+		"build_speed": 2520,
+		"size": { "x": 96, "y": 64 },
+		"hitbox": { "y": 0, "x": 8, "w": 85, "h": 57 },
+		"select": { "y": -4, "h": 96, "w": 64 },
+		"tiles": [
+			[14, 14, 14],
+			[14, 14, 14]
+		]
+	},
+	"engineering_bay": {
+		"anims": [
+			{ "anim": "engi_bay", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 125 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "engi_bay_build", "layer": 1, "delay": 30 },
+		"producing_anim": { "anim": "engi_bay_anim", "layer": 1, "delay": 6 },
+		"hp": 850,
+		"gives_queue": "engineering_bay",
+		"build_speed": 1890,
+		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 16, "x": 16, "w": 97, "h": 61 },
+		"select": { "y": -4, "h": 128, "w": 96 },
+		"tiles": [
+			[14, 14, 14, 14],
+			[14, 14, 14, 14],
+			[14, 14, 14, 14]
+		]
+	},
+	"missile_turret": {
+		"anims": [
+			{ "anim": "misl_turret", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 75 },
+		"sight": 11,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "misl_turret_build", "layer": 1, "delay": 30 },
+		"turrets": [
+			{
+				"turn_speed": 5.625,
+				"directions": 32,
+				"anim": { "anim": "misl_turret_shoot", "layer": 1, "delay" : 10 },
+				"offset": { "x": 0, "y": 0 },
+				"barrel": 0
+			}
+		],
+		"barrels": [
+			{
+				"weapons": [{ "name": "weapon.misl", "cooldown": 31.5 }],
+				"offset": 0,
+				"priority": 1
+			}
+		],
+		"hp": 200,
+		"build_speed": 945,
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 0, "x": 16, "w": 33, "h": 49 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[14, 14],
+			[14, 14]
+		]
+	},
+	"factory": {
+		"anims": [
+			{ "anim": "factory", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 200, "sc:vespene_gas": 100 },
+		"sight": 8,
+		"spawn_offset": {"x": 64, "y": 64},
+		"exit_offset": {"x": 64, "y": 96},
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "factory_build", "layer": 1, "delay": 30 },
+		"producing_anim": { "anim": "factory_anim", "layer": 1, "delay": 6 },
+		"hp": 1250,
+		"gives_queue": "factory",
+		"build_speed": 2520,
+		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 8, "x": 8, "w": 113, "h": 81 },
+		"select": { "y": -4, "h": 128, "w": 96 },
+		"tiles": [
+			[14, 14, 14, 14],
+			[14, 14, 14, 14],
+			[14, 14, 14, 14]
+		]
+	},
+	"starport": {
+		"anims": [
+			{ "anim": "starport", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 150, "sc:vespene_gas": 100 },
+		"sight": 8,
+		"spawn_offset": {"x": 64, "y": 64},
+		"exit_offset": {"x": 64, "y": 96},
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "starport_build", "layer": 1, "delay": 30 },
+		"producing_anim": { "anim": "starport_anim", "layer": 1, "delay": 6 },
+		"hp": 1300,
+		"gives_queue": "starport",
+		"build_speed": 2520,
+		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 8, "x": 16, "w": 97, "h": 79 },
+		"select": { "y": -4, "h": 128, "w": 96 },
+		"tiles": [
+			[14, 14, 14, 14],
+			[14, 14, 14, 14],
+			[14, 14, 14, 14]
+		]
+	},
+	"science_facility": {
+		"anims": [
+			{ "anim": "research", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 100, "vespene_gas": 150 },
+		"sight": 10,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "research_build", "layer": 1, "delay": 30 },
+		"producing_anim": { "anim": "research_anim", "layer": 1, "delay": 6 },
+		"hp": 850,
+		"gives_queue": "science_facility",
+		"build_speed": 1890,
+		"size": { "x": 128, "y": 96 },
+		"hitbox": { "y": 10, "x": 16, "w": 97, "h": 77 },
+		"select": { "y": -4, "h": 128, "w": 96 },
+		"tiles": [
+			[14, 14, 14, 14],
+			[14, 14, 14, 14],
+			[14, 14, 14, 14]
+		]
+	},
+	"armory": {
+		"anims": [
+			{ "anim": "armory", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 100, "vespene_gas": 50 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "armory_build", "layer": 1, "delay": 30 },
+		"producing_anim": { "anim": "armory_anim", "layer": 1, "delay": 6 },
+		"hp": 750,
+		"gives_queue": "armory",
+		"build_speed": 2520,
+		"size": { "x": 96, "y": 64 },
+		"hitbox": { "y": 0, "x": 0, "w": 96, "h": 55 },
+		"select": { "y": -4, "h": 96, "w": 64 },
+		"tiles": [
+			[14, 14, 14],
+			[14, 14, 14]
+		]
+	},
+	"bunker": {
+		"anims": [
+			{ "anim": "pillbox", "layer": 1 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 100 },
+		"sight": 10,
+		"garrison_building": 4,
+		"garrison_extra_range": 32,
+		"garrison_shoot_delay": 2,
+		"garrison_muzzle": [
+			{ "type": "hitscan", "effect": "effect.pillbox_shoot"}
+		],
+		"turrets": [
+			{
+				"turn_speed": 5.625,
+				"directions": 8,
+				"anim": { "anim": "effect.pillbox_shoot", "layer": 1, "delay" : 10 },
+				"offset": { "x": 0, "y": 0 },
+				"barrel": 0
+			}
+		],
+		"barrels": [
+			{
+				"weapons": [{ "name": "weapon.misl", "cooldown": 31.5 }],
+				"offset": 0,
+				"priority": 1
+			}
+		],	
+		"muzzle": "effect.pillbox_shoot",
+		"directions": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "pillbox_build", "layer": 1, "delay": 30 },
+		"hp": 350,
+		"build_speed": 945,
+		"size": { "x": 96, "y": 64 },
+		"hitbox": { "y": 8, "x": 16, "w": 65, "h": 41 },
+		"select": { "y": -4, "h": 96, "w": 64 },
+		"tiles": [
+			[14, 14, 14],
+			[14, 14, 14]
+		]
+	},
+	"nuclear_silo": {
+		"anims": [
+			{ "anim": "nuke_silo", "layer": 1 },
+			{ "anim": "nuke_silo_anim", "layer": 2, "delay": 10 }
+		],
+		"queue": "command_center",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 100, "sc:vespen_gas": 100 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "nuke_silo_build", "layer": 1, "delay": 30 },
+		"hp": 600,
+		"build_speed": 2520,
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 16, "x": -5, "w": 69, "h": 42 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[10, 14],
+			[10, 14]
+		]
+	},
+	"covert_ops": {
+		"anims": [
+			{ "anim": "covert_ops", "layer": 1 }
+		],
+		"queue": "barracks",
+		"armor": "building",
+		"requirements": ["command_center"],
+		"cost": { "sc:mineral": 50, "sc:vespen_gas": 50 },
+		"sight": 10,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "covert_ops_build", "layer": 1, "delay": 30 },
+		"hp": 750,
+		"gives_queue": "covert_ops",
+		"build_speed": 1260,
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 8, "x": -15, "w": 76, "h": 47 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[10, 14],
+			[10, 14]
+		]
+	},
+	"machine_shop": {
+		"anims": [
+			{ "anim": "machine_shop_anim", "layer": 1, "delay": 10 }
+		],
+		"queue": "factory",
+		"armor": "building",
+		"requirements": ["factory"],
+		"cost": { "sc:mineral": 50, "sc:vespen_gas": 50 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "machine_shop_build", "layer": 1, "delay": 30 },
+		"hp": 750,
+		"gives_queue": "machine_shop",
+		"build_speed": 1260,
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 8, "x": -7, "w": 71, "h": 49 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[10, 14],
+			[10, 14]
+		]
+	},
+	"comsat_station": {
+		"anims": [
+			{ "anim": "comsat", "layer": 1, "delay": 10 },
+			{ "anim": "comsat_anim", "layer": 2, "delay": 10 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["factory"],
+		"cost": { "sc:mineral": 50, "sc:vespen_gas": 50 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "comsat_build", "layer": 1, "delay": 30 },
+		"hp": 500,
+		"build_speed": 1260,
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 16, "x": -5, "w": 69, "h": 42 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[10, 14],
+			[10, 14]
+		]
+	},
+	"control_tower": {
+		"anims": [
+			{ "anim": "control_tower", "layer": 1, "delay": 10 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["factory"],
+		"cost": { "sc:mineral": 50, "sc:vespen_gas": 50 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "control_tower_build", "layer": 1, "delay": 30 },
+		"hp": 500,
+		"build_speed": 1260,
+		"gives_queue": "control_tower",
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 8, "x": -15, "w": 76, "h": 47 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[10, 14],
+			[10, 14]
+		]
+	},
+	"physics_lab": {
+		"anims": [
+			{ "anim": "physics", "layer": 1, "delay": 10 },
+			{ "anim": "physics_anim", "layer": 2, "delay": 10 }
+		],
+		"queue": "scv",
+		"armor": "building",
+		"requirements": ["factory"],
+		"cost": { "sc:mineral": 50, "sc:vespen_gas": 50 },
+		"sight": 8,
+		"tags": ["capturable_building", "building"],
+		"build_anim": { "anim": "physics_build", "layer": 1, "delay": 30 },
+		"hp": 600,
+		"build_speed": 1260,
+		"gives_queue": "physics_lab",
+		"size": { "x": 64, "y": 64 },
+		"hitbox": { "y": 8, "x": -15, "w": 76, "h": 47 },
+		"select": { "y": -4, "h": 64, "w": 64 },
+		"tiles": [
+			[10, 14],
+			[10, 14]
 		]
 	}
 }

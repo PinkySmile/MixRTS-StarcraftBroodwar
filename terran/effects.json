@@ -1,0 +1,26 @@
+{
+	"effect.pillbox_shoot_0": {
+		"anim": { "anim": "effect.pillbox_shoot_0", "layer": 2 }
+	},
+	"effect.pillbox_shoot_1": {
+		"anim": { "anim": "effect.pillbox_shoot_1", "layer": 2 }
+	},
+	"effect.pillbox_shoot_2": {
+		"anim": { "anim": "effect.pillbox_shoot_2", "layer": 2 }
+	},
+	"effect.pillbox_shoot_3": {
+		"anim": { "anim": "effect.pillbox_shoot_3", "layer": 2 }
+	},
+	"effect.pillbox_shoot_4": {
+		"anim": { "anim": "effect.pillbox_shoot_4", "layer": 2 }
+	},
+	"effect.pillbox_shoot_5": {
+		"anim": { "anim": "effect.pillbox_shoot_5", "layer": 2 }
+	},
+	"effect.pillbox_shoot_6": {
+		"anim": { "anim": "effect.pillbox_shoot_6", "layer": 2 }
+	},
+	"effect.pillbox_shoot_7": {
+		"anim": { "anim": "effect.pillbox_shoot_7", "layer": 2 }
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"explosive_missile": {
+		"radius": 1,
+		"dmg_type": "missile"
+	},
+	"concussive": {
+		"radius": 1,
+		"dmg_type": "blast"
+	},
+	"normal": {
+		"radius": 1,
+		"dmg_type": "bullet"
+	}
+}

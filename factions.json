@@ -18,12 +18,18 @@
 	},
 	"terran": {
 		"objects": [ "terran/buildings.json", "terran/units.json" ],
-		"animations": [ "terran/animations.json", "concrete/concrete_anim.json" ],
+		"animations": [
+			"concrete/concrete_anim.json",
+			"terran/animations.json",
+			"terran/weapons/anim.json",
+			"terran/units/SCV/anim.json",
+			"terran/units/marine/anim.json"
+		],
 		"sounds": [ "terran/sounds.json" ],
 		"upgrades": [ "terran/upgrades.json" ],
 		"weapons": [ "terran/weapons.json" ],
-		"warheads": [ "terran/warheads.json" ],
-		"effects": [],
+		"warheads": [ "warheads.json" ],
+		"effects": [ "terran/effects.json" ],
 		"ui_params": {
 			"blazon": "ui/common/blazon_a.png",
 			"cameo_prefix": "a",
@@ -103,6 +109,11 @@
 				"requires_producer": true,
 				"behavior": "single_queue",
 				"unit_spawn": "none"
+			},
+			"starport": {
+				"requires_producer": true,
+				"behavior": "single_queue",
+				"unit_spawn": "none"
 			}
 		}
 	},
@@ -112,7 +123,7 @@
 		"sounds": [ "protoss/sounds.json" ],
 		"upgrades": [ "protoss/upgrades.json" ],
 		"weapons": [ "protoss/weapons.json" ],
-		"warheads": [ "protoss/warheads.json" ],
+		"warheads": [ "warheads.json" ],
 		"effects": [],
 		"ui_params": {
 			"blazon": "ui/common/blazon_a.png",
@@ -152,7 +163,7 @@
 		"sounds": [ "zerg/sounds.json" ],
 		"upgrades": [ "zerg/upgrades.json" ],
 		"weapons": [ "zerg/weapons.json" ],
-		"warheads": [ "zerg/warheads.json" ],
+		"warheads": [ "warheads.json" ],
 		"effects": [],
 		"ui_params": {
 			"blazon": "ui/common/blazon_a.png",
