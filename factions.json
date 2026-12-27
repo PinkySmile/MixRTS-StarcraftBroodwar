@@ -37,7 +37,11 @@
 		},
 		"primary_queue": "command_center",
 		"starting_objects": [
-			{ "name": "command_center", "offset": { "x": -64, "y": -32 }, "queue": "" }
+			{ "name": "command_center", "offset": { "x": -64, "y": -32 }, "queue": "" },
+			{ "name": "scv", "offset": { "x": -64, "y": 64 }, "queue": "" },
+			{ "name": "scv", "offset": { "x": -32, "y": 64 }, "queue": "" },
+			{ "name": "scv", "offset": { "x":   0, "y": 64 }, "queue": "" },
+			{ "name": "scv", "offset": { "x":  32, "y": 64 }, "queue": "" }
 		],
 		"preview": {
 			"file": "terran/animations.json",
