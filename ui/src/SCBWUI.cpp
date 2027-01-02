@@ -499,9 +499,9 @@ void SCBWUI::update()
 	this->_redPower->setVisible(percent <= 50);
 }
 
-void SCBWUI::render()
+void SCBWUI::render(sf::RenderTarget &canvas)
 {
-	UI::render();
+	UI::render(canvas);
 	if (this->_dragging) {
 		sf::VertexArray array{sf::PrimitiveType::LineStrip, 5};
 
@@ -520,7 +520,7 @@ void SCBWUI::render()
 		array[2].color = sf::Color{0xC5, 0xB6, 0xA4};
 		array[3].color = sf::Color{0xC5, 0xB6, 0xA4};
 		array[4].color = sf::Color{0xC5, 0xB6, 0xA4};
-		game->screen->draw(array);
+		canvas.draw(array);
 	}
 }
 
@@ -567,7 +567,7 @@ void SCBWUI::playEVA(EVASound sound, unsigned int expireIn, unsigned int priorit
 	UI::playEVA(sound, expireIn, priority, cooldown, args);
 }
 
-void SCBWUI::_displaySelectedObjectUI(const GameObject &object)
+void SCBWUI::_displaySelectedObjectUI(sf::RenderTarget &canvas, const GameObject &object)
 {
 	auto select = object.getSelectBox();
 	Vector2i size = select.size;
@@ -581,7 +581,7 @@ void SCBWUI::_displaySelectedObjectUI(const GameObject &object)
 	rect.setOutlineThickness(1);
 	rect.setOutlineColor(sf::Color::Black);
 	rect.setFillColor(sf::Color{0, 0, 0, 128});
-	game->screen->draw(rect);
+	canvas.draw(rect);
 
 	rect.setSize({(size.x - 2.f) * object.animationState.health, 2});
 	if (object.animationState.health >= 0.5)
@@ -590,8 +590,8 @@ void SCBWUI::_displaySelectedObjectUI(const GameObject &object)
 		rect.setFillColor(sf::Color::Yellow);
 	else
 		rect.setFillColor(sf::Color::Red);
-	game->screen->draw(rect);
-	this->_displaySelectBox(top, size);
+	canvas.draw(rect);
+	this->_displaySelectBox(canvas, top, size);
 	top.y += 4;
 
 	auto percent = object.getStorageDisplay();
@@ -609,7 +609,7 @@ void SCBWUI::_displaySelectedObjectUI(const GameObject &object)
 				rect.setFillColor(sf::Color{0, 255, 0, 255});
 			else
 				rect.setFillColor(sf::Color{0, 0, 0, 128});
-			game->screen->draw(rect);
+			canvas.draw(rect);
 			pos.x += 3;
 		}
 	}

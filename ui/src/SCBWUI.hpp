@@ -74,7 +74,7 @@ private:
 	void _updateQueueCameos();
 
 protected:
-	void _displaySelectedObjectUI(const GameObject &object) override;
+	void _displaySelectedObjectUI(sf::RenderTarget &canvas, const GameObject &object) override;
 
 public:
 	SCBWUI(
@@ -88,7 +88,7 @@ public:
 	);
 	~SCBWUI() noexcept override;
 	void update() override;
-	void render() override;
+	void render(sf::RenderTarget &canvas) override;
 	void playEVA(EVASound sound, unsigned int expireIn, unsigned int priority, unsigned int cooldown, const std::string &args) override;
 };
 
